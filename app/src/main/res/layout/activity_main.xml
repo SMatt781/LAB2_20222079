@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/ConfiguracionId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Configuración de Notas Anteriores"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="74dp" />
+
+    <TextView
+        android:id="@+id/MarqueId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Marque para incluir notas activas en el promedio"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="112dp" />
+
+    <TextView
+        android:id="@+id/marqueId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Parámetros del Curso"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="462dp" />
+
+    <EditText
+        android:id="@+id/nota1Id6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="text"
+        android:textSize="8sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.821"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="495dp" />
+
+    <EditText
+        android:id="@+id/nota1Id7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="text"
+        android:textSize="8sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.821"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="545dp" />
+
+    <TextView
+        android:id="@+id/marqueId3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Peso del Examen FInal:"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="558dp" />
+
+    <TextView
+        android:id="@+id/marqueId2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nota mínima para aprobar:"
+        tools:layout_editor_absoluteX="29dp"
+        tools:layout_editor_absoluteY="508dp" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="406dp"
+        android:layout_height="44dp"
+        android:text="CALCULAR NOTA MINIMA"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.408"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="638dp" />
+
+    <TextView
+        android:id="@+id/pesosId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pesos"
+        tools:layout_editor_absoluteX="211dp"
+        tools:layout_editor_absoluteY="187dp" />
+
+    <EditText
+        android:id="@+id/nota1Id9"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.572"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="271dp" />
+
+    <EditText
+        android:id="@+id/nota1Id"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.572"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="215dp" />
+
+    <EditText
+        android:id="@+id/nota1Id13"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.386"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="374dp" />
+
+    <EditText
+        android:id="@+id/nota1Id8"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.386"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/notasId" />
+
+    <EditText
+        android:id="@+id/nota1Id14"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.572"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="374dp" />
+
+    <EditText
+        android:id="@+id/nota1Id10"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.386"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="271dp" />
+
+    <EditText
+        android:id="@+id/nota1Id11"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.386"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="325dp" />
+
+    <EditText
+        android:id="@+id/nota1Id12"
+        android:layout_width="46dp"
+        android:layout_height="42dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginLeft="30sp"
+        android:layout_marginRight="80sp"
+        android:ems="10"
+        android:hint="Nota 1"
+        android:inputType="number"
+        android:textSize="10sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.572"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="325dp" />
+
+    <TextView
+        android:id="@+id/notasId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notas"
+        tools:layout_editor_absoluteX="148dp"
+        tools:layout_editor_absoluteY="187dp" />
+
+    <CheckBox
+        android:id="@+id/checkBox2"
+        android:layout_width="42dp"
+        android:layout_height="40dp"
+        tools:layout_editor_absoluteX="61dp"
+        tools:layout_editor_absoluteY="217dp" />
+
+    <CheckBox
+        android:id="@+id/checkBox3"
+        android:layout_width="42dp"
+        android:layout_height="40dp"
+        tools:layout_editor_absoluteX="61dp"
+        tools:layout_editor_absoluteY="273dp" />
+
+    <CheckBox
+        android:id="@+id/checkBox4"
+        android:layout_width="42dp"
+        android:layout_height="40dp"
+        tools:layout_editor_absoluteX="61dp"
+        tools:layout_editor_absoluteY="327dp" />
+
+    <CheckBox
+        android:id="@+id/checkBox5"
+        android:layout_width="42dp"
+        android:layout_height="40dp"
+        tools:layout_editor_absoluteX="61dp"
+        tools:layout_editor_absoluteY="376dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
